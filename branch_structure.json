@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "fix/issue-331-livevalidator-ts-cleanup",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "fix/issue-331-livevalidator-ts-cleanup": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "fix/issue-331-livevalidator-ts-cleanup",
+    "origin"
+  ]
+}
